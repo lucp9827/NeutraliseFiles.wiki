@@ -5,7 +5,8 @@ The two-sample problem is one of the earliest problems in statistics: given two 
 ### NeutraliseFiles
 NeutraliseFiles is the collection of results from the Neutralise framework. 
 
-* Core Team
+### Core Team
+
 # Adding code/results to NeutraliseFiles
 # Bugs/Issues
 # Yearly Summary
