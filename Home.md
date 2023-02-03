@@ -15,7 +15,6 @@ NeutraliseFiles contains the following 5 directories;
 Additionally, you can find 4 .RData files that contain all the summarized results in this repository and a shiny app that can run locally.
 All these elements are also added to a zip-file. 
 
-### Core Team
 
 # Adding code/results to NeutraliseFiles
 
