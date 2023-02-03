@@ -3,7 +3,7 @@
 The two-sample problem is one of the earliest problems in statistics: given two samples, the question is whether or not the observations were sampled from the same distribution. Many statistical tests have been developed for this problem, and many tests have been evaluated in simulation studies, but hardly any study has tried to set up a neutral comparison study. We introduce an open science initiative that potentially allows for neutral comparisons of two-sample tests. It is designed as an open-source R package, a repository, and an online R Shiny app. We refer to https://github.com/lucp9827/Neutralise for more details on how to use the R package. 
 
 ### NeutraliseFiles
-NeutraliseFiles is the collection of results from the Neutralise framework. This initiative is set up as an open science collaboration, and we hope that many users will make use of it and return the code and results to enhance this initiative. 
+NeutraliseFiles is the collection of results from the Neutralise framework. 
 NeutraliseFiles contains the following 5 directories;
 
 1. **Data:** This Folder contains the available data generator functions.
@@ -12,19 +12,29 @@ NeutraliseFiles contains the following 5 directories;
 4. **Methods:** This Folder contains the available statistical methods.
 5. **Results:** This folder contains the result of all combinations of statistical methods and simulation scenarios available, a text file ‘Finished’ with information on the simulation runs already done, an R-file describing the status of all methods, and a Local folder for the results of the single operating mode.
 
-Additionally, you can find 4 .RData files that contain all the summarized results in this repository and a shiny app that can be run locally.
-All these elements are also added to a zip-file, which makes it easier to download. 
+Additionally, you can find 4 .RData files that contain all the summarized results in this repository and a shiny app that can run locally.
+All these elements are also added to a zip-file. 
 
 ### Core Team
 
 # Adding code/results to NeutraliseFiles
 
+This initiative is set up as an open science collaboration, and we hope that many users will make use of it and return the code and results to enhance this initiative. It just takes 5 steps! New users to GitHub can find a quickstart guide of Github on the following website: https://docs.github.com/en/get-started/quickstart/hello-world
+
+1. Go to github.com/login and sign in
+2. Go to https://github.com/lucp9827/NeutraliseFiles 
+3. Fork (copy) the repository ‘NeutraliseFiles’ to your own account. (https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+4. Add your code and results to this copy of NeutraliseFiles on your own account. Commit changes made to ‘NeutraliseFiles’ folders. 
+5. 
 ### Code 
 #### Adding a new Data Generation method to the Data directory
 
 
 ### Results 
 ### Upload to NeutraliseFiles 
-# Bugs/Issues
+# Bugs/Issues/Suggestions
+
+If you find bugs or have suggestions, please post them as [GitHub issues](https://github.com/lucp9827/NeutraliseFiles/issues). 
+
 # Yearly Summary
 # Version release
