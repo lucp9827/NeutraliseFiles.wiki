@@ -19,13 +19,19 @@ All these elements are also added to a zip-file.
 
 # Adding code/results to NeutraliseFiles
 
-This initiative is set up as an open science collaboration, and we hope that many users will make use of it and return the code and results to enhance this initiative. It just takes 5 steps! New users to GitHub can find a quickstart guide of Github on the following website: https://docs.github.com/en/get-started/quickstart/hello-world
+This initiative is set up as an open science collaboration, and we hope that many users will make use of it and return the code and results to enhance this initiative. **It just takes 5 steps!** New users to GitHub can find a quickstart guide of Github on the following website: https://docs.github.com/en/get-started/quickstart/hello-world
 
 1. Go to github.com/login and sign in
 2. Go to https://github.com/lucp9827/NeutraliseFiles 
-3. Fork (copy) the repository ‘NeutraliseFiles’ to your own account. (https://docs.github.com/en/get-started/quickstart/fork-a-repo)
-4. Add your code and results to this copy of NeutraliseFiles on your own account. Commit changes made to ‘NeutraliseFiles’ folders. 
-5. 
+3. [Fork] (copy) the repository ‘NeutraliseFiles’ to your own account. (https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+4. Add your code and results to this copy of NeutraliseFiles on your own account. Make sure the new files are in the correct directories. Commit changes made to ‘NeutraliseFiles’ folders. 
+5. Create a pull request to merge changes (commits) with the original NeutraliseFiles. 
+
+All the pull requests will be checked by the core team and if validated they will be added to the repository. 
+Pull requests are validated based on the following; 
+* The codes are in the correct format and in the correct directory ([Methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#223-adding-a-new-statistical-test-to-the-methods-directory),[Data generation methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#221-adding-a-new-data-generation-method-to-the-data-directory)), 
+* the results are in the correct directory and can be reproduced by the core team, 
+
 ### Code 
 #### Adding a new Data Generation method to the Data directory
 
