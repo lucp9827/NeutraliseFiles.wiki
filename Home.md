@@ -18,6 +18,8 @@ All these elements are also added to a zip-file.
 ### Core team
 
 The core team will evaluate pull requests and issues. Changes to NeutraliseFiles will be communicated through new version releases. 
+The core team will also assist users when needed. 
+
 
 # Adding code/results to NeutraliseFiles
 
