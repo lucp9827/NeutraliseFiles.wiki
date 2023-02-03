@@ -31,12 +31,20 @@ All the pull requests will be checked by the core team and if validated they wil
 Pull requests are validated based on the following; 
 * the codes are in the correct format and in the correct directory (check format: [Methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#223-adding-a-new-statistical-test-to-the-methods-directory),[Data generation methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#221-adding-a-new-data-generation-method-to-the-data-directory)), 
 * the results are in the correct directory and can be reproduced by the core team 
-* Specify in pull request what is commited. 
+* specification on what is added to NeutraliseFiles
+* contact information 
 
 # Bugs/Issues/Suggestions
 
 If you find bugs or have suggestions, please post them as [GitHub issues](https://github.com/lucp9827/NeutraliseFiles/issues). 
+For minor issues/bugs, the core team will correct these and release a new version of NeutraliseFiles. 
+For major issues/bugs (e.g. package doesn't work anymore, theoretical mistakes,...), the core team will contact the authors and discuss a fix. If this is not possible, all the code will be deleted. After which a new version of NeutraliseFiles is released. 
 
+# Version release
+
+There will be a new version release when new methods/results are included, and/or when issues/bugs are fixed. These version releases will be accompanied by a detailed report on what has changed. 
 
 # Yearly Summary
-# Version release
+
+
+
