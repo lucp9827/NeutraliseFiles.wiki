@@ -31,7 +31,7 @@ All the pull requests will be checked by the core team and if validated they wil
 Pull requests are validated based on the following; 
 * the codes are in the correct format and in the correct directory (check format: [Methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#223-adding-a-new-statistical-test-to-the-methods-directory),[Data generation methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#221-adding-a-new-data-generation-method-to-the-data-directory)), 
 * the results are in the correct directory and can be reproduced by the core team 
-* 
+* Specify in pull request what is commited. 
 
 # Bugs/Issues/Suggestions
 
