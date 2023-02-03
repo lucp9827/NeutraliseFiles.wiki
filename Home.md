@@ -46,5 +46,6 @@ There will be a new version release when new methods/results are included, and/o
 
 # Yearly Summary
 
-
+We provide a yearly summary of the results on NeutraliseFiles.
+While we strive for a framework that is neutral, this type of report cannot be neutral. The author of the report will include scenarios, and examples that are striking/interesting and show the value of this framework. Although this report isn't neutral, all the results are publicly available and can be consulted by anyone. 
 
