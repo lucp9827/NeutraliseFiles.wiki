@@ -12,9 +12,11 @@ NeutraliseFiles contains the following 5 directories;
 4. **Methods:** This Folder contains the available statistical methods.
 5. **Results:** This folder contains the result of all combinations of statistical methods and simulation scenarios available, a text file ‘Finished’ with information on the simulation runs already done, an R-file describing the status of all methods, and a Local folder for the results of the single operating mode.
 
-Additionally, you can find 4 .RData files that contain all the summarized results in this repository and a shiny app that can be run locally. 
+Additionally, you can find 4 .RData files that contain all the summarized results in this repository and a shiny app that can be run locally.
+All these elements are also added to a zip-file, which makes it easier to download. 
 
 ### Core Team
+
 
 # Adding code/results to NeutraliseFiles
 ### Code
