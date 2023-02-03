@@ -23,7 +23,7 @@ This initiative is set up as an open science collaboration, and we hope that man
 
 1. Go to github.com/login and sign in
 2. Go to https://github.com/lucp9827/NeutraliseFiles 
-3. [Fork] (copy) the repository ‘NeutraliseFiles’ to your own account. (https://docs.github.com/en/get-started/quickstart/fork-a-repo)
+3. [Fork](https://docs.github.com/en/get-started/quickstart/fork-a-repo) (copy) the repository ‘NeutraliseFiles’ to your own account.
 4. Add your code and results to this copy of NeutraliseFiles on your own account. Make sure the new files are in the correct directories. Commit changes made to ‘NeutraliseFiles’ folders. 
 5. Create a pull request to merge changes (commits) with the original NeutraliseFiles. 
 
