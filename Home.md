@@ -1,9 +1,17 @@
 # Introduction 
 ### Neutralise
-The two-sample problem is one of the earliest problems in statistics: given two samples, the question is whether or not the observations were sampled from the same distribution. Many statistical tests have been developed for this problem, and many tests have been evaluated in simulation studies, but hardly any study has tried to set up a neutral comparison study. In this project, we introduce an open science initiative that potentially allows for neutral comparisons of two-sample tests. It is designed as an open-source R package, a repository, and an online R Shiny app. We refer to https://github.com/lucp9827/Neutralise for more details on how to use the R package. 
+The two-sample problem is one of the earliest problems in statistics: given two samples, the question is whether or not the observations were sampled from the same distribution. Many statistical tests have been developed for this problem, and many tests have been evaluated in simulation studies, but hardly any study has tried to set up a neutral comparison study. We introduce an open science initiative that potentially allows for neutral comparisons of two-sample tests. It is designed as an open-source R package, a repository, and an online R Shiny app. We refer to https://github.com/lucp9827/Neutralise for more details on how to use the R package. 
 
 ### NeutraliseFiles
 NeutraliseFiles is the collection of results from the Neutralise framework. This initiative is set up as an open science collaboration, and we hope that many users will make use of it and return the code and results to enhance this initiative. 
+NeutraliseFiles contains the following 5 directories;
+
+1. **Data:** This Folder contains the available data generator functions.
+2. **Settings:** This Folder contains the settings for the existing data generators. If the settings have been simulated, the setting files change from an R-data file extension to an R workspace.
+3. **Issues:** This Folder contains text files with possible issues in the functionality and lay-out of the R-files (Data generator/Settings file/ Method file) for the Neutralise function.
+4. **Methods:** This Folder contains the available statistical methods.
+5. **Results:** This folder contains the result of all combinations of statistical methods and simulation scenarios available, a text file ‘Finished’ with information on the simulation runs already done, an R-file describing the status of all methods, and a Local folder for the results of the single operating mode.
+
 
 ### Core Team
 
