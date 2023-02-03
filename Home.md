@@ -29,8 +29,8 @@ This initiative is set up as an open science collaboration, and we hope that man
 
 All the pull requests will be checked by the core team and if validated they will be added to the repository. 
 Pull requests are validated based on the following; 
-* The codes are in the correct format and in the correct directory ([Methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#223-adding-a-new-statistical-test-to-the-methods-directory),[Data generation methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#221-adding-a-new-data-generation-method-to-the-data-directory)), 
-* the results are in the correct directory and can be reproduced by the core team, 
+* the codes are in the correct format and in the correct directory (check format: [Methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#223-adding-a-new-statistical-test-to-the-methods-directory),[Data generation methods](https://github.com/lucp9827/Neutralise/blob/master/Demonstration/Demonstration.md#221-adding-a-new-data-generation-method-to-the-data-directory)), 
+* the results are in the correct directory and can be reproduced by the core team 
 
 ### Code 
 #### Adding a new Data Generation method to the Data directory
