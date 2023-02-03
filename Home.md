@@ -35,6 +35,7 @@ Pull requests are validated based on the following;
 * the results are in the correct directory and can be reproduced by the core team 
 * specification on what is added to NeutraliseFiles
 * contact information 
+If a pull request isn't validated, feedback will be given to the user so that adjustments can be made. 
 
 # Bugs/Issues/Suggestions
 
