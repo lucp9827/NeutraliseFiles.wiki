@@ -38,7 +38,7 @@ Pull requests are validated based on the following;
 
 If you find bugs or have suggestions, please post them as [GitHub issues](https://github.com/lucp9827/NeutraliseFiles/issues). 
 For minor issues/bugs, the core team will correct these and release a new version of NeutraliseFiles. 
-For major issues/bugs (e.g. package doesn't work anymore, theoretical mistakes,...), the core team will contact the authors and discuss a fix. If this is not possible, all the code will be deleted. After which a new version of NeutraliseFiles is released. 
+For major issues/bugs (e.g. package doesn't work anymore or is out-of-date, theoretical mistakes,...), the core team will contact the authors and discuss a fix. If this is not possible, all the code will be deleted. After which a new version of NeutraliseFiles is released. 
 
 # Version release
 
