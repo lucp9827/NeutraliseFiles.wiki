@@ -43,8 +43,9 @@ If a pull request isn't validated, feedback will be given to the user so that ad
 # Bugs/Issues/Suggestions
 
 If you find bugs or have suggestions, please post them as [GitHub issues](https://github.com/lucp9827/NeutraliseFiles/issues). 
-For minor issues/bugs, the core team will correct these and release a new version of NeutraliseFiles. 
-For major issues/bugs (e.g. package doesn't work anymore or is out-of-date, theoretical mistakes,...), the core team will contact the authors and discuss a fix. If this is not possible, all the code will be deleted. After which a new version of NeutraliseFiles is released. 
+The core team will not adjust code provided by users. However, the core team will initiate contact with the contributors to communicate these issues and support the contributor to solve these issues. When the issue can not be solved, the code will be removed from NeutraliseFiles. Any changes to NeutraliseFiles due to issues will be communicated transparently and through a new version release of NeutraliseFiles. This version release is accompanied by full report on all the changes. 
+Issues with Neutralise due to  future updates of R will be handled by  the technical staff and the  core team..  When code from contributors is dependent on a package that is not compatible with a future R-version, this event will be handled as an issue and communicated to the contributor. Any changes due to updates, will be communicated through a new version release of the repository/package. 
+
 
 # Version release
 
