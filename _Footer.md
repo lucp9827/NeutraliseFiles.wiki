@@ -1,7 +1,20 @@
+# The protocol for the Yearly summary report
+
 This Page describes the protocol that will be followed for producing the yearly summary report. 
-# Information
+
+## Information
+
 * Provide an overview of the tests and the scenarios included for evaluation. This can be presented in an appendix. 
 * Provide information about the package version. 
-# Type I error rate
+
+## Type I error rate
+
 * Screen tests under $H_0$ scenarios and report about controlling the nominal type I error rate. The results will be presented as boxplots of type I error rates: one boxplot per test/distribution combination. Jittered points are added to the boxplot, with colours referring to the sample size.
 * Tests that have a type I error rate larger than the nominal 5\% level of significance, will not be further evaluated (95\% confidence limits accounting for the Monte Carlo sampling variability will be used for this purpose). 
+
+## Power
+
+* For each test that controls the type I error rate, present power-power curves for comparison with the best test are presented, separately for $n=20$ and $n=200$. Each power-power plot is complemented with a numerical summary: proportions of scenarios for with the test has larger power, 0-10\% lower power, 10-20\% lower power, and more than 20\% lower power than the best test. OR: proportion of scenarios for which the test has larger power than the best test, and the median of the power differences for scenarios under which the test has smaller power than the best test. 
+
+* Based on the previous set of graphs, a few overall good tests will be selected, and these tests are two-by-two compared with power-power plots. 
+* Based on the two previous sets of graphs, and using information on the moments of the distributions, we try to understand under what scenarios tests perform better or worse than others. 
