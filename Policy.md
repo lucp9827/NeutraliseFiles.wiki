@@ -19,7 +19,7 @@ In short (some details follow later):
 
 Code for methods and data generation methods should be formatted as explained in the following subsections. This is also explained with examples in the demonstration file of the Neutralise package.
 In general, when code depends on new libraries, the function should be specified as ‘package::function’ to avoid overlapping packages. Code that includes ‘library()’ or ‘require()’ will not be accepted.
-### ## Data generation method
+### Data generation method
 If you want to add a new data generation method to the NeutraliseFiles system, you need to add an R-file to the Data directory that contains the code to simulate data.
 First, you add a Description as a comment in the R-file. After which you can add the main function to generate the data. This function may refer to other functions in the same R-file or to other packages. When there is a package dependency, write the function in the following way: ‘package::functionname’.
 The main function must contain only the following input parameters
