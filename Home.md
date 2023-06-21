@@ -22,6 +22,9 @@ Changes to NeutraliseFiles will be communicated through new version releases.
 
 The constitution of the core teams is still in progress; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
 
+### Technical support
+
+The technical support includes maintenance of the R-package, the first responder to the issues reported in Github, and handling the pull request. When a pull request also involves new functionalities for the R-package (e.g. new visualisation methods for the results), then the core team will be contacted.  
 
 
 # Adding code/results to NeutraliseFiles
