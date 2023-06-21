@@ -15,6 +15,12 @@ In short (some details follow later):
 * The Core Team aims to have 5 to 7 members.
 * Once a year the Core Team publishes online an updated summary of the simulation results. Note this is only a summary; the detailed simulation results remain of course available all of the time. 
 * The Core Team has the task to promote the use of the Neutralise R package and to disseminate the results as widely as possible.
+
+**Constitution of the Core Team : **
+
+The constitution of the core teams is still in progress; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
+
+
 ## R Code format for methods and data generation methods
 
 Code for methods and data generation methods should be formatted as explained in the following subsections. This is also explained with examples in the demonstration file of the Neutralise package.
