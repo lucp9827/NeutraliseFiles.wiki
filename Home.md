@@ -17,8 +17,11 @@ All these elements are also added to a zip-file.
 
 ### Core team
 
-The core team will evaluate pull requests and issues. Changes to NeutraliseFiles will be communicated through new version releases. 
-The core team will also assist users when needed. 
+Decisions about new R functionalities (e.g. new visualisation methods), publications, communication, and outreach, will be taken by the core team. Issues that cannot be solved by the technical support staff, will be forwarded to the core team and they need to make decisions (e.g. when simulation scenarios are detected to be similar, then the technical support staff cannot make a call, and the core team needs to be consulted).
+Changes to NeutraliseFiles will be communicated through new version releases.
+
+The constitution of the core teams is still in progress; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
+
 
 
 # Adding code/results to NeutraliseFiles
