@@ -20,6 +20,10 @@ In short (some details follow later):
 
 The constitution of the core teams is still in progress; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
 
+## Novel contributions 
+
+As stated in the general guidelines of the policy, new contributions of scenarios (i.e. data generation methods and/or settings) will be compared to the existing scenarios. When new scenarios are very similar to the existing ones, the data engineer will contact the Core Team. 
+The comparison of scenarios will be based on a similarity distance between the scenarios. This distance metric has the following form: $\frac{(M_{j1}-M_{j2})^2}{j(j+1)}$, where $M_{jk}$ is the j-th (scaled) moment in scenario k (moment 1 will be ignored, because under $H_0$ the means are equal under all scenarios). This distance is inspired by the principal component decomposition of the Anderson-Darling statistic (truncated after moment 4).  With these distances a Multidimensional Scaling plot will be constructed. 
 
 ## R Code format for methods and data generation methods
 
