@@ -18,7 +18,7 @@ In short (some details follow later):
 
 **Constitution of the Core Team : **
 
-The constitution of the core teams is still in progress; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
+**The constitution of the core teams is still in progress**; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
 
 ## Novel contributions 
 
