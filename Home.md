@@ -15,17 +15,6 @@ NeutraliseFiles contains the following 5 directories;
 Additionally, you can find 4 .RData files that contain all the summarized results in this repository and a shiny app that can run locally.
 All these elements are also added to a zip-file. 
 
-### Core team
-
-Decisions about new R functionalities (e.g. new visualisation methods), publications, communication, and outreach, will be taken by the core team. Issues that cannot be solved by the technical support staff, will be forwarded to the core team and they need to make decisions (e.g. when simulation scenarios are detected to be similar, then the technical support staff cannot make a call, and the core team needs to be consulted).
-Changes to NeutraliseFiles will be communicated through new version releases.
-
-The constitution of the core teams is still in progress; associate editors of statistical journals with research expertise in two-sample hypothesis testing will be contacted to participate in the Neutralise initiative. The goal will be a constitution of 5 to 7 members. 
-
-### Technical support
-
-The technical support includes maintenance of the R-package, the first responder to the issues reported in Github, and handling the pull request. When a pull request also involves new functionalities for the R-package (e.g. new visualisation methods for the results), then the core team will be contacted.  
-
 
 # Adding code/results to NeutraliseFiles
 
