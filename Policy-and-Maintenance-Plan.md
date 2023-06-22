@@ -21,7 +21,7 @@ In short (some details follow later):
 ## Novel contributions 
 
 As stated in the general guidelines of the policy, new contributions of scenarios (i.e. data generation methods and/or settings) will be compared to the existing scenarios. When new scenarios are very similar to the existing ones, the data engineer will contact the Core Team. 
-The comparison of scenarios will be based on a similarity distance between the scenarios. This distance metric has the following form: $\frac{(M_{j1}-M_{j2})^2}{j(j+1)}$, where $M_{jk}$ is the j-th (scaled) moment in scenario k (moment 1 will be ignored, because under $H_0$ the means are equal under all scenarios). This distance is inspired by the principal component decomposition of the Anderson-Darling statistic (truncated after moment 4).  With these distances a Multidimensional Scaling plot will be constructed. 
+The comparison of scenarios will be based on a similarity distance between the scenarios. This distance metric has the following form: $\Sigma_j\frac{(M_{j1}-M_{j2})^2}{j(j+1)}$, where $M_{jk}$ is the j-th (scaled) moment in scenario k (moment 1 will be ignored, because under $H_0$ the means are equal under all scenarios). This distance is inspired by the principal component decomposition of the Anderson-Darling statistic (truncated after moment 4).  With these distances a Multidimensional Scaling plot will be constructed. 
 **At this time, this procedure is not (yet) included in the R-package, as we are still optimizing the procedure.**
 
 ## R Code format for methods and data generation methods
