@@ -48,6 +48,6 @@ Issues with Neutralise due to  future updates of R will be handled by  the techn
 
 There will be a new version release when new methods/results are included, and/or when issues/bugs are fixed. These version releases will be accompanied by a detailed report on what has changed. 
 
-# Yearly Summary
+# Annual Summary Report
 
-We provide a yearly report on the results of NeutraliseFiles. You can find more information [here](https://github.com/lucp9827/NeutraliseFiles/wiki/Yearly-Summary-Report), and the last yearly report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
+We provide an annual summary report on the results of NeutraliseFiles. You can find more information [here](https://github.com/lucp9827/NeutraliseFiles/wiki/Yearly-Summary-Report), and the last annual report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
