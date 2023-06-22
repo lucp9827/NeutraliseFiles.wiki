@@ -1,5 +1,3 @@
-# Policy and Maintenance Plan
- 
 ## General
 As a general policy we aim to be as transparent as possible, reach as many researchers in the field as possible, and adhere to the open science and open source philosophy. This policy should maximally guarantee a neutral comparison of two-sample tests. 
 
