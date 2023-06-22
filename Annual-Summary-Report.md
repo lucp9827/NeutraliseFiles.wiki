@@ -2,7 +2,7 @@
 
 This Page describes the protocol that will be followed for producing the annual summary report. 
 
-You can find the yearly report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
+You can find the annual summary report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
 ## Information
 
 * Provide an overview of the tests and the scenarios included for evaluation. This can be presented in an appendix. 
