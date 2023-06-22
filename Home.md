@@ -50,4 +50,4 @@ There will be a new version release when new methods/results are included, and/o
 
 # Annual Summary Report
 
-We provide an annual summary report on the results of NeutraliseFiles. You can find more information [here](https://github.com/lucp9827/NeutraliseFiles/wiki/Yearly-Summary-Report), and the last annual report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
+We provide an annual summary report on the results of NeutraliseFiles. You can find more information [here](https://github.com/lucp9827/NeutraliseFiles/wiki/Annual-Summary-Report), and the last annual report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
