@@ -15,7 +15,7 @@ You can find the annual summary report [here](https://github.com/lucp9827/Neutra
 
 ## Power
 
-* For each test that controls the type I error rate, present power-power curves for comparison with the best test are presented, separately for $n=20$ and $n=200$. Each power-power plot is complemented with a numerical summary: proportions of scenarios for with the test has larger power, 0-10\% lower power, 10-20\% lower power, and more than 20\% lower power than the best test. OR: proportion of scenarios for which the test has larger power than the best test, and the median of the power differences for scenarios under which the test has smaller power than the best test. 
+* For each test that controls the type I error rate, present power-power curves for comparison with the best test are presented, separately for $n=20$ and $n=200$. Each power-power plot is complemented with a numerical summary: proportion of scenarios for which the test has larger power than the best test, and the median of the power differences for scenarios under which the test has smaller power than the best test. 
 
 * Based on the previous set of graphs, a few overall good tests will be selected, and these tests are two-by-two compared with power-power plots. 
 * Based on the two previous sets of graphs, and using information on the moments of the distributions, we try to understand under what scenarios tests perform better or worse than others. 
