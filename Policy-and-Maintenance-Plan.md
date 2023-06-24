@@ -9,6 +9,7 @@ In short (some details follow later):
 * Contributions (via a pull request on GitHub) are first checked for their technical correctness by a technical staff member (data engineer) of the Data Science Institute (DSI) of Hasselt University. This person is not a statistician and can only evaluate the contributions in terms of their adherence to the required format. 
 * When contributions go through the technical evaluation, new scenarios will be compared to the existing scenarios. When new scenarios are very similar to the existing ones, the data engineer will contact the Core Team. The Core Team will make a final call on the inclusion of the new scenarios (this is to avoid an overflow of similar scenarios ). Decisions and suggestions are communicated via GitHub. 
 * Contributions may also exist in new R functions (e.g. for visualizing and summarising the results). Such contributions will be looked at by the core team which makes the final decision on inclusion or not (majority vote). 
+* Contributors are asked to explicitly state the null and alternative hypotheses of the methods in their code files. These hypotheses will be revised by the Core Team, each time the R-package gets updated.   
 * When R and R packages are updated, then the data engineer of DSI will check the Neutralize package and update the package if required. If some of the methods no longer work because of updates of some of the R packages, the original contributor of the method will be contacted and he/she will be asked to solve the problem. If the contributor does not do it, then the Core Team will try to resolve the issue. 
 * The Core Team aims to have 5 to 7 members.
 * Once a year the Core Team publishes online an updated summary of the simulation results. Note this is only a summary; the detailed simulation results remain of course available all of the time. 
@@ -37,7 +38,7 @@ The main function must contain only the following input parameters
 The main function has only one output, a data frame ’db’. This data frame contains the simulated data where the first column ‘y’ is the simulated data (n1 + n2). The second column ‘group’ defines the group of the observation (1=group1, 2=group2).
 ### Methods
 Statistical tests can be added to the NeutraliseFiles system as an R file with a single function. This function must be named Test and specify one argument db, which is a data frame with two columns that is a result of the data generation method (see subsection 2.2.1). This function may refer to other functions in the same R-file or to other packages.
-The R-file must contain a header that gives a NAME and a DESCRIPTION of the method and REFERENCES to the literature if appropriate. Also, at the end of the R-file comments add the ’END’ comment.
+The R-file must contain a header that gives a NAME, HYPOTHESIS and a DESCRIPTION of the method and REFERENCES to the literature if appropriate. Also, at the end of the R-file comments add the ’END’ comment.
  
 ## Pull requests
 All the pull requests will be checked by a technical staff member of DSI core team and if validated they will be added to the repository. Pull requests are validated based on the following;
