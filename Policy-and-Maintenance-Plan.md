@@ -47,13 +47,13 @@ The R-file must contain a header that gives a NAME, HYPOTHESIS and a DESCRIPTION
 ## Pull requests
 All the pull requests will be checked by a technical staff member of DSI core team and if validated they will be added to the repository. Pull requests are validated based on the following;
 
-*the codes are in the correct format and in the correct directory
+* the codes are in the correct format and in the correct directory
 
-*the results are in the correct directory and can be reproduced
+* the results are in the correct directory and can be reproduced
 
-*specifications about what is added to NeutraliseFiles
+* specifications about what is added to NeutraliseFiles
 
-*contact information
+* contact information
 
 
 If a pull request isn't validated, feedback will be given to the contributor so that adjustments can be made.
