@@ -34,22 +34,24 @@ If you want to add a new data generation method to the NeutraliseFiles system, y
 First, you add a Description as a comment in the R-file. After which you can add the main function to generate the data. This function may refer to other functions in the same R-file or to other packages. When there is a package dependency, write the function in the following way: ‘package::functionname’.
 The main function must contain only the following input parameters
 * ‘n1’ , ‘n2’ -> sample size per group: Neutralise automatically tests all scenarios for sample sizes: 10-10, 20-20, 100-100, 10-100
-* ‘parameters’ -> vector that has the length of the amount of parameters needed to simulate data + 1 (the ‘null’ column, which indicates if a setting is specified under the null hypothesis (see section 2.2.2 of the Neutralise demonstration file).
+* ‘parameters’ -> vector that has the length of the amount of parameters needed to simulate data + 1 (the ‘null’ column, which indicates if a setting is specified under the null hypothesis (see section 2.2.2 of the Neutralise demonstration file for more details).
 
 
 The main function has only one output, a data frame ’db’. This data frame contains the simulated data where the first column ‘y’ is the simulated data (n1 + n2). The second column ‘group’ defines the group of the observation (1=group1, 2=group2).
 ### Methods
-Statistical tests can be added to the NeutraliseFiles system as an R file with a single function. This function must be named Test and specify one argument db, which is a data frame with two columns that is a result of the data generation method (see subsection 2.2.1 of the Neutralise of the demonstration file). This function may refer to other functions in the same R-file or to other packages.
+Statistical tests can be added to the NeutraliseFiles system as an R file with a single function. This function must be named Test and specify one argument db, which is a data frame with two columns that is a result of the data generation method (see subsection 2.2.1 of the Neutralise demonstration file for more details). This function may refer to other functions in the same R-file or to other packages.
 
 
 The R-file must contain a header that gives a NAME, HYPOTHESIS and a DESCRIPTION of the method and REFERENCES to the literature if appropriate. Also, at the end of the R-file comments add the ’END’ comment.
  
 ## Pull requests
 All the pull requests will be checked by a technical staff member of DSI core team and if validated they will be added to the repository. Pull requests are validated based on the following;
-the codes are in the correct format and in the correct directory
-the results are in the correct directory and can be reproduced
-specifications about what is added to NeutraliseFiles
-contact information
+*the codes are in the correct format and in the correct directory
+*the results are in the correct directory and can be reproduced
+*specifications about what is added to NeutraliseFiles
+*contact information
+
+
 If a pull request isn't validated, feedback will be given to the contributor so that adjustments can be made.
 ## Issues
 Issues and bugs can be reported in the Github issues tab, this will ensure complete transparency on these issues and how they are handled. 
