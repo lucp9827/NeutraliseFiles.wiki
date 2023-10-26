@@ -46,14 +46,20 @@ The R-file must contain a header that gives a NAME, HYPOTHESIS and a DESCRIPTION
  
 ## Pull requests
 All the pull requests will be checked by a technical staff member of DSI core team and if validated they will be added to the repository. Pull requests are validated based on the following;
+
 *the codes are in the correct format and in the correct directory
+
 *the results are in the correct directory and can be reproduced
+
 *specifications about what is added to NeutraliseFiles
+
 *contact information
 
 
 If a pull request isn't validated, feedback will be given to the contributor so that adjustments can be made.
 ## Issues
 Issues and bugs can be reported in the Github issues tab, this will ensure complete transparency on these issues and how they are handled. 
+
+
 The core team will not adjust code provided by users. However, the core team will initiate contact with the contributors to communicate these issues and support the contributor to solve these issues. When the issue can not be solved, the code will be removed from NeutraliseFiles. Any changes to NeutraliseFiles due to issues will be communicated transparently and through a new version release of NeutraliseFiles. This version release is accompanied by a full report on all the changes. 
 Issues with Neutralise due to future updates of R will be handled by the technical staff and the core team.  When code from contributors is dependent on a package that is not compatible with a future R-version, this event will be handled as an issue and communicated to the contributor. Any changes due to updates will be communicated through a new version release of the repository/package. 
