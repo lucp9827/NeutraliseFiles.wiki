@@ -1,8 +1,11 @@
 # The protocol for the Annual summary report
 
-This Page describes the protocol that will be followed for producing the annual summary report. Questions or suggestions for this report can be communicated through the Issues tab on <https://github.com/lucp9827/NeutraliseFiles/>, which will be evaluated by the Core Team. 
+This Page describes the protocol that will be followed for producing the annual summary report. 
 
 You can find the annual summary report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
+
+Questions or suggestions for this report can be communicated through the Issues tab on <https://github.com/lucp9827/NeutraliseFiles/>, which will be evaluated by the Core Team. 
+
 ## Information
 
 * Provide an overview of the tests and the scenarios included for evaluation. This can be presented in an appendix. 
