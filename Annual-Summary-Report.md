@@ -4,7 +4,7 @@ This Page describes the protocol that will be followed for producing the annual 
 
 You can find the annual summary report [here](https://github.com/lucp9827/NeutraliseFiles/blob/main/Report/report.md). 
 
-Questions or suggestions for this report can be communicated through the Issues tab on <https://github.com/lucp9827/NeutraliseFiles/>, which will be evaluated by the Core Team. 
+Questions or suggestions for this report can be communicated through the Issues tab on <https://github.com/lucp9827/NeutraliseFiles/>, these will be evaluated and handles by the Core Team. 
 
 ## Information
 
