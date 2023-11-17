@@ -14,6 +14,7 @@ In short (some details follow later):
 * The Core Team aims to have 5 to 7 members.
 * Once a year the Core Team publishes online an updated summary of the simulation results. Note this is only a summary; the detailed simulation results remain of course available all of the time. 
 * The Core Team has the task to promote the use of the Neutralise R package and to disseminate the results as widely as possible.
+* Once a year the Core team evaluates the protocol for the annual summary report, and evaluates suggestions made by users. 
 
 **Constitution of the Core Team : **
 
